@@ -1,0 +1,13 @@
+{
+  "name": "familysearch-research-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "optionalDependencies": { "playwright": "1.65.2", "sharp": "0.35.6" },
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "mcp": "node src/mcp.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}
